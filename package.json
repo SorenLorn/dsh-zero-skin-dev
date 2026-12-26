@@ -1,0 +1,55 @@
+{
+  "name": "dsh-ayanami-skin",
+  "version": "1.2.2",
+  "description": "绫波丽主题 EVA 装甲 HUD 皮肤：整体视觉由 CSS 变量与伪元素实现，含背景插画与分层顺序入场动画，不创建 DOM 节点。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./skin.css": "./skin.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "skin.css",
+    "assets/**",
+    "cordis.patch.yml",
+    "screenshots.json",
+    "LICENSE",
+    "CHANGELOG.md",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SorenLorn/dsh-eva-ayanami-skin.git"
+  },
+  "homepage": "https://github.com/SorenLorn/dsh-eva-ayanami-skin#readme",
+  "bugs": {
+    "url": "https://github.com/SorenLorn/dsh-eva-ayanami-skin/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "skin",
+    "theme",
+    "ayanami",
+    "evangelion"
+  ],
+  "license": "MIT"
+}

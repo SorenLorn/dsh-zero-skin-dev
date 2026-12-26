@@ -217,7 +217,8 @@ dsh-ayanami-skin/        # GitHub 仓库：SorenLorn/dsh-zero-skin-dev
 ├─ package.json          # main → lib/index.js，type=module，dsh.bundle.patch
 ├─ cordis.patch.yml      # 激活清单（插件市场必需，非调试文件）
 ├─ screenshots.json      # 插件市场截图清单（1-8 张，相对路径）
-├─ LICENSE               # MIT（素材授权单独说明）
+├─ LICENSE               # MIT
+├─ NOTICE.md             # 素材授权说明（插画素材不在 MIT 范围内）
 ├─ CHANGELOG.md          # 版本与改动记录
 ├─ lib/
 │  ├─ index.js           # Host：静态路由 /ayanami-skin/* + index-inject 注入 skin.css
@@ -257,4 +258,4 @@ description:
 
 ## 许可
 
-代码部分采用 MIT 许可；`assets/` 中的 EVA 同人插画及截图素材版权归原作者所有，随包分发前请自行确认授权（详见 [LICENSE](./LICENSE)）。
+代码部分采用 MIT 许可；`assets/` 中的 EVA 同人插画及截图素材版权归原作者所有，随包分发前请自行确认授权（详见 [NOTICE.md](./NOTICE.md)）。

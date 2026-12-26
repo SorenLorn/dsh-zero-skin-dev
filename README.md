@@ -48,7 +48,7 @@ npx @deepseek-ai/dsh web
 ### 方式二：从 GitHub 安装
 
 ```bash
-npx @deepseek-ai/dsh plugin --profile web add https://github.com/SorenLorn/dsh-eva-ayanami-skin
+npx @deepseek-ai/dsh plugin --profile web add https://github.com/SorenLorn/dsh-zero-skin-dev
 ```
 
 ### 方式三：插件市场
@@ -213,7 +213,7 @@ getComputedStyle(document.body).getPropertyValue('--dsw-alias-label-primary')  /
 ## 文件结构
 
 ```
-dsh-ayanami-skin/        # GitHub 仓库名：dsh-eva-ayanami-skin
+dsh-ayanami-skin/        # GitHub 仓库：SorenLorn/dsh-zero-skin-dev
 ├─ package.json          # main → lib/index.js，type=module，dsh.bundle.patch
 ├─ cordis.patch.yml      # 激活清单（插件市场必需，非调试文件）
 ├─ screenshots.json      # 插件市场截图清单（1-8 张，相对路径）
@@ -240,15 +240,15 @@ dsh-ayanami-skin/        # GitHub 仓库名：dsh-eva-ayanami-skin
 本插件按 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 的收录规则准备：
 
 - `package.json` 同时声明 `dsh.bundle`（必需，决定可安装性）与 `dsh.client`（前端 UI）；
-- 仓库地址：`https://github.com/SorenLorn/dsh-eva-ayanami-skin`（公开仓库，添加 `dsh-plugin` topic，建仓满 1 天后可提 PR）；
+- 仓库地址：`https://github.com/SorenLorn/dsh-zero-skin-dev`（公开仓库，添加 `dsh-plugin` topic，建仓满 1 天后可提 PR）；
 - 在 awesome 列表中归入 **theme**（Themes & Appearance），会进入 dsh-market 的「主题」Tab；
 - 截图通过仓库内的 `screenshots.json` 声明，换图只需推自己的仓库。
 
-投稿时在 awesome-dsh-plugin 仓库新增 `data/plugins/SorenLorn__dsh-eva-ayanami-skin.yml`（不要手改生成的 README）：
+投稿时在 awesome-dsh-plugin 仓库新增 `data/plugins/SorenLorn__dsh-zero-skin-dev.yml`（不要手改生成的 README）：
 
 ```yaml
-url: https://github.com/SorenLorn/dsh-eva-ayanami-skin
-name: SorenLorn/dsh-eva-ayanami-skin
+url: https://github.com/SorenLorn/dsh-zero-skin-dev
+name: SorenLorn/dsh-zero-skin-dev
 category: theme
 description:
   en: Rei Ayanami EVA-armor HUD skin for DeepSeek Harness that recolors the UI with CSS variables and pseudo-elements, with background art and staggered entrance animations.

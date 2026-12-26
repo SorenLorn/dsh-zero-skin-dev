@@ -23,11 +23,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/SorenLorn/dsh-eva-ayanami-skin.git"
+    "url": "git+https://github.com/SorenLorn/dsh-zero-skin-dev.git"
   },
-  "homepage": "https://github.com/SorenLorn/dsh-eva-ayanami-skin#readme",
+  "homepage": "https://github.com/SorenLorn/dsh-zero-skin-dev#readme",
   "bugs": {
-    "url": "https://github.com/SorenLorn/dsh-eva-ayanami-skin/issues"
+    "url": "https://github.com/SorenLorn/dsh-zero-skin-dev/issues"
   },
   "engines": {
     "node": ">=20"
